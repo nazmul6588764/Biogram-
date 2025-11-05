@@ -1,0 +1,8 @@
+{
+  "name": "biogram",
+  "description": "A feature-rich single-page communication application for messaging and WebRTC-based voice/video calls, styled with Tailwind CSS and powered by Firebase for real-time backend services. This app includes user authentication, profile management, a friend request system using unique usernames, real-time chat, and user blocking functionality.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
